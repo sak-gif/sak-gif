@@ -5,7 +5,6 @@
 **Je configure, sécurise et teste des réseaux et des systèmes.**<br>
 <sub>I configure, secure and test networks and systems.</sub>
 
-![OUVERT AU](https://img.shields.io/badge/OUVERT%20AU-STAGE%20DE%20FIN%20D%27%C3%89TUDES%20%286%20MOIS%29-6366F1?style=for-the-badge&labelColor=0F172A) ![BASÉ EN](https://img.shields.io/badge/BAS%C3%89%20EN-MAURITANIE-0891B2?style=for-the-badge&labelColor=0F172A)
 
 [![LINKEDIN](https://img.shields.io/badge/LINKEDIN-MOHAMED%20MAHMOUD%20SAK-0A66C2?style=for-the-badge&labelColor=0F172A)](https://linkedin.com/in/muhammad-mahmud-sak-5b7a5337b) [![EMAIL](https://img.shields.io/badge/EMAIL-M%27%C3%89CRIRE-0891B2?style=for-the-badge&labelColor=0F172A&logo=gmail&logoColor=white)](mailto:muhamad.mahmud.sak@gmail.com) [![TRYHACKME](https://img.shields.io/badge/TRYHACKME-VOIR-6366F1?style=for-the-badge&labelColor=0F172A&logo=tryhackme&logoColor=white)](https://tryhackme.com/p/Sak.) [![WHATSAPP](https://img.shields.io/badge/WHATSAPP-%2B222%2032160126-25D366?style=for-the-badge&labelColor=0F172A&logo=whatsapp&logoColor=white)](https://wa.me/22232160126)
 
