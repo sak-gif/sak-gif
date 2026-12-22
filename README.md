@@ -15,7 +15,7 @@
 ## À propos · About me
 
 - Étudiant en dernière année Réseaux, Systèmes et Sécurité à **SupNum** (Mauritanie).
-- Réseaux avec **Cisco IOS** (VLAN, OSPF, STP, EtherChannel) ; j'étudie **Huawei VRP**.
+- Réseaux avec **Cisco IOS** (VLAN, OSPF, STP, EtherChannel).
 - Sécurité avec **Nmap, Burp Suite et SQLmap** ; administration **Linux** et **Docker**.
 - Je prépare le **CCNA** et le **HCIA-Datacom**.
 - Je cherche un **stage de fin d'études de 6 mois** en réseaux et télécommunications.
