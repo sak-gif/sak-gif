@@ -16,10 +16,8 @@
 ## 👨‍💻 About me
 
 - 🎓 Final-year Networks, Systems and Security student at **SupNum** (Mauritania).
-- 🌐 Networking with **Cisco IOS** (VLAN, OSPF, STP, EtherChannel); studying **Huawei VRP**.
+- 🌐 Networking with **Cisco IOS** (VLAN, OSPF, STP, EtherChannel)
 - 🔐 Security with **Nmap, Burp Suite and SQLmap**; **Linux** administration and **Docker**.
-- 📚 Preparing **CCNA** and **HCIA-Datacom**.
-- 🔎 Looking for a **6-month end-of-studies internship** in networks and telecommunications.
 
 ---
 
@@ -64,10 +62,6 @@
 |---|---|---|
 | [**Resilient Campus Network**](https://github.com/sak-gif/resilient-campus-network) | 3-switch campus design with inter-VLAN routing, STP tuning, EtherChannel and failover testing | Cisco Packet Tracer |
 | [**SSH-Guard-Mini**](https://github.com/sak-gif/SSH-Guard-Mini) | Key-only SSH, firewall, brute-force blocking and failed-login reporting | Ubuntu, Bash/Python, UFW, fail2ban |
-| **IHSAN** | Blockchain-based donation platform | Blockchain |
-| **PrepBac** | Exam preparation platform | Web |
-| **Hotely** | Hotel booking application | Web |
-
 ---
 
 ## 💼 Experience
