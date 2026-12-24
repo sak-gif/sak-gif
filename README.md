@@ -4,7 +4,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1500&color=1B8FA0&center=true&vCenter=true&width=650&lines=I+configure%2C+secure+and+test+networks+and+systems." alt="I configure, secure and test networks and systems." />
 
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-MOHAMED%20MAHMOUD%20SAK-0A66C2?style=for-the-badge&labelColor=0F172A)](https://linkedin.com/in/muhammad-mahmud-sak-5b7a5337b)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-MOHAMED%20MAHMOUD%20SAK-0A66C2?style=for-the-badge&labelColor=0F172A)](https://linkedin.com/in/mohamed-mahmoud-sak)
 [![Email](https://img.shields.io/badge/EMAIL-WRITE%20ME-0891B2?style=for-the-badge&labelColor=0F172A&logo=gmail&logoColor=white)](mailto:muhamad.mahmud.sak@gmail.com)
 [![TryHackMe](https://img.shields.io/badge/TRYHACKME-VIEW-6366F1?style=for-the-badge&labelColor=0F172A&logo=tryhackme&logoColor=white)](https://tryhackme.com/p/Sak.)
 [![WhatsApp](https://img.shields.io/badge/WHATSAPP-%2B222%2032160126-25D366?style=for-the-badge&labelColor=0F172A&logo=whatsapp&logoColor=white)](https://wa.me/22232160126)
