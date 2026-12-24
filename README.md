@@ -15,7 +15,7 @@
 
 ## 👨‍💻 About me
 
-- 🎓 Final-year Networks, Systems and Security student at **SupNum** (Mauritania).
+- 🎓 Final year Networks, Systems and Security student at **SupNum** (Mauritania).
 - 🌐 Networking with **Cisco IOS** (VLAN, OSPF, STP, EtherChannel)
 - 🔐 Security with **Nmap, Burp Suite and SQLmap**; **Linux** administration and **Docker**.
 
