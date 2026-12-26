@@ -23,7 +23,7 @@
 
 ## 🧰 Tech stack
 
-**Networkin**
+**Networking**
 
 ![Cisco IOS](https://img.shields.io/badge/Cisco_IOS-6366F1?style=flat-square&logo=cisco&logoColor=white)
 ![Packet Tracer](https://img.shields.io/badge/Packet_Tracer-6366F1?style=flat-square&logo=cisco&logoColor=white)
